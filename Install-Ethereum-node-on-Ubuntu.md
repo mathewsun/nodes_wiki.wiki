@@ -1,0 +1,28 @@
+https://github.com/remyroy/ethstaker/blob/main/merge-goerli-prater.md
+
+https://someresat.medium.com/guide-to-staking-on-ethereum-ubuntu-lighthouse-773f5d982e03
+
+for connect to geth from local network should add param --http.addr 0.0.0.0
+
+geth.service
+
+[Unit] Description=Go Ethereum Client - Geth (Goerli) After=network.target Wants=network.target
+
+[Service] User=goeth Group=goeth Type=simple Restart=always RestartSec=5 TimeoutStopSec=180 ExecStart=geth
+--http
+--http.addr 0.0.0.0
+--http.corsdomain "*"
+--http.api "admin,debug,txpool,personal,eth,net,web3"
+--maxpeers 1000
+--cache 8192
+--datadir /var/lib/goethereum
+--metrics
+--metrics.expensive
+--pprof
+--authrpc.jwtsecret=/var/lib/ethereum/jwttoken
+
+[Install] WantedBy=default.target
+дать права папке чтобы открыть sudo chmod 0777 keystore
+
+sudo journalctl -f -u geth.service -o cat | ccze -A sudo journalctl -f -u lighthousebeacon.service -o cat | ccze -A
+sudo systemctl start lighthousebeacon.service sudo systemctl status lighthousebeacon.service
