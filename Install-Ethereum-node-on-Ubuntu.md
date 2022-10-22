@@ -26,3 +26,15 @@ geth.service
 
 sudo journalctl -f -u geth.service -o cat | ccze -A sudo journalctl -f -u lighthousebeacon.service -o cat | ccze -A
 sudo systemctl start lighthousebeacon.service sudo systemctl status lighthousebeacon.service
+
+
+
+
+
+----------------------------------------------------
+Restart lighthouse node on crash:
+sudo systemctl stop lighthousebeacon
+sudo bash -c "rm -r /var/lib/lighthouse/beacon/*"
+sudo systemctl start lighthousebeacon
+
+
