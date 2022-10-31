@@ -38,3 +38,17 @@ sudo bash -c "rm -r /var/lib/lighthouse/beacon/*"
 sudo systemctl start lighthousebeacon
 
 
+----------------------------------------------------
+
+JSON
+localhost:8545
+{
+	"jsonrpc":"2.0",
+	"method":"eth_getBalance",
+	"params":[
+		"0xFBb1b73C4f0BDa4f67dcA266ce6Ef42f520fBB98", 
+		"latest"
+	],
+	"id":1
+}
+
