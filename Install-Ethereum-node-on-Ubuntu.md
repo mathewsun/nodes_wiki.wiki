@@ -52,3 +52,16 @@ localhost:8545
 	"id":1
 }
 
+----
+
+`
+{
+	"jsonrpc":"2.0",
+	"method":"eth_syncing",
+	"params":[],
+	"id":1
+}
+`
+----
+
+
