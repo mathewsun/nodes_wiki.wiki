@@ -2,6 +2,8 @@ https://github.com/remyroy/ethstaker/blob/main/merge-goerli-prater.md
 
 https://someresat.medium.com/guide-to-staking-on-ethereum-ubuntu-lighthouse-773f5d982e03
 
+geth --syncmode full --http --http.corsdomain "*" --http.api "admin,debug,txpool,personal,eth,net,web3" --maxpeers 1000 --cache 8192
+
 for connect to geth from local network should add param --http.addr 0.0.0.0
 
 geth.service
