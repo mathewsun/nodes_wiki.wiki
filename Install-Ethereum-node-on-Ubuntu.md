@@ -63,5 +63,62 @@ localhost:8545
 }
 `
 ----
+`
+{
+	"jsonrpc":"2.0",
+	"method":"net_peerCount",
+	"params":[],
+	"id":1
+}
+`
+-------------
+`
+{
+    "jsonrpc":"2.0",
+    "method":"eth_accounts",
+    "params":[],
+    "id":1
+    }
+`
+-------------
+`
+{
+    "jsonrpc":"2.0",
+    "method":"shh_newIdentity",
+    "params":[],
+    "id":1
+    }
+`
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
