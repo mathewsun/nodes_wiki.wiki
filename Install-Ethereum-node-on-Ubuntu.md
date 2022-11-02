@@ -26,6 +26,11 @@ geth.service
 [Install] WantedBy=default.target
 дать права папке чтобы открыть sudo chmod 0777 keystore
 
+
+https://beacon:f0a9e4351d6740a49d19abdf2babe7a3@eth2-beacon-mainnet.infura.io
+
+
+
 sudo journalctl -f -u geth.service -o cat | ccze -A sudo journalctl -f -u lighthousebeacon.service -o cat | ccze -A
 sudo systemctl start lighthousebeacon.service sudo systemctl status lighthousebeacon.service
 
