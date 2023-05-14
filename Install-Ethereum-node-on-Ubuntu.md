@@ -48,8 +48,13 @@ sudo systemctl start lighthousebeacon
 install last rust version:
 rustup update stable
 
+how update v3.2.1 to v4.1.0:
+delete folder /usr/local/bin/lighthouse
+download v4.1.0, unpackage, copy to this folder
 
+sudo bash -c "rm -r /var/lib/lighthouse/beacon/*"
 
+start service 
 
 ----------------------------------------------------
 
