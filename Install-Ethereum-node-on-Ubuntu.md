@@ -45,6 +45,12 @@ sudo bash -c "rm -r /var/lib/lighthouse/beacon/*"
 sudo systemctl start lighthousebeacon
 
 
+install last rust version:
+rustup update stable
+
+
+
+
 ----------------------------------------------------
 
 JSON
